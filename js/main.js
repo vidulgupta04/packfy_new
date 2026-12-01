@@ -346,7 +346,7 @@ function initializeContactForm() {
     }
 
     emailjs.init({
-        publicKey: "user_pKmIC71nUl8hcRxSwAN8m",
+        publicKey: "9BMyLGGKopbz4292c",
         limitRate: {
             id: "packfy-enquiry",
             throttle: 10000
@@ -382,8 +382,8 @@ function initializeContactForm() {
         try {
 
             await emailjs.sendForm(
-                "gmail",
-                "test_template",
+                "service_lyz5fs8",
+                "template_iunz46y",
                 form
             );
 
