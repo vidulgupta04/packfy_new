@@ -1597,10 +1597,6 @@ img {
         font-size: 19px;
     }
 
-    .application-card:last-child {
-        grid-column: 1 / -1;
-    }
-
     .cta-section {
         padding-block: 45px;
     }
