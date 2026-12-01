@@ -317,19 +317,16 @@ function initializeEnquiryButtons() {
 }
 
 
+
 /* ========================================
-   AJAX ENQUIRY FORM - NETLIFY
+   AJAX ENQUIRY FORM - EMAILJS
 ======================================== */
 
 function initializeContactForm() {
 
     const form = document.getElementById("enquiryForm");
-
-    const submitButton =
-        document.getElementById("submitButton");
-
-    const formStatus =
-        document.getElementById("formStatus");
+    const submitButton = document.getElementById("submitButton");
+    const formStatus = document.getElementById("formStatus");
 
     if (!form || !submitButton || !formStatus) {
         return;
@@ -337,72 +334,61 @@ function initializeContactForm() {
 
     const originalButtonText = submitButton.innerHTML;
 
+    if (typeof emailjs === "undefined") {
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            showFormStatus(
+                "Email service unavailable. Please email info@packfy.in.",
+                "error"
+            );
+        });
+        return;
+    }
+
+    emailjs.init({
+        publicKey: "user_pKmIC71nUl8hcRxSwAN8m",
+        limitRate: {
+            id: "packfy-enquiry",
+            throttle: 10000
+        }
+    });
+
     form.addEventListener("submit", async function (event) {
 
         event.preventDefault();
 
-        if (!form.checkValidity()) {
+        if (submitButton.disabled) {
+            return;
+        }
 
+        if (!form.checkValidity()) {
             form.reportValidity();
             return;
+        }
 
+        // Basic spam protection
+        if (form.elements["bot-field"]?.value) {
+            return;
         }
 
         formStatus.className = "form-status";
         formStatus.textContent = "";
-
-        /*
-         * Local preview mode:
-         * Netlify Forms cannot process a local file submission.
-         */
-
-        if (
-            window.location.protocol === "file:" ||
-            window.location.hostname === "localhost" ||
-            window.location.hostname === "127.0.0.1"
-        ) {
-
-            showFormStatus(
-                "The form is ready. Enquiry submission will be available after deploying to Netlify.",
-                "error"
-            );
-
-            return;
-
-        }
 
         submitButton.disabled = true;
 
         submitButton.innerHTML =
             'Sending... <i class="fa-solid fa-spinner fa-spin"></i>';
 
-        const formData = new FormData(form);
-
         try {
 
-            const response = await fetch("/", {
-
-                method: "POST",
-
-                headers: {
-                    "Content-Type":
-                        "application/x-www-form-urlencoded"
-                },
-
-                body: new URLSearchParams(formData).toString()
-
-            });
-
-            if (!response.ok) {
-
-                throw new Error(
-                    "Submission failed: " + response.status
-                );
-
-            }
+            await emailjs.sendForm(
+                "gmail",
+                "test_template",
+                form
+            );
 
             showFormStatus(
-                "Thank you! Your enquiry has been submitted.",
+                "Thank you! Your enquiry has been submitted successfully. Our team will get back to you shortly.",
                 "success"
             );
 
@@ -410,7 +396,7 @@ function initializeContactForm() {
 
         } catch (error) {
 
-            console.error("Packfy enquiry error:", error);
+            console.error("Packfy EmailJS error:", error);
 
             showFormStatus(
                 "Unable to submit your enquiry. Please email info@packfy.in or try again later.",
@@ -434,6 +420,7 @@ function initializeContactForm() {
     }
 
 }
+
 
 
 /* ========================================

@@ -21,6 +21,7 @@
         @media (min-width: 901px) { .application-grid, .industry-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
         @media (max-width: 900px) { #solutions .solution-grid, .product-grid { grid-template-columns: 1fr; } }
     </style>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
     <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -145,7 +146,7 @@
                 <div class="contact-detail"><i class="fa-regular fa-envelope"></i><div><h3>Email Us</h3><a href="mailto:info@packfy.in">info@packfy.in</a></div></div>
             </div>
             <div class="contact-form-wrapper reveal"><h3>Request a Quote</h3><p>Tell us about your packaging requirements.</p>
-                <form id="enquiryForm" name="packfy-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                <form id="enquiryForm" name="packfy-enquiry" method="POST">
                     <input type="hidden" name="form-name" value="packfy-enquiry">
                     <div hidden><label>Do not fill this field <input name="bot-field"></label></div>
                     <div class="form-row"><div class="form-group"><label for="name">Full Name *</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div><div class="form-group"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization" placeholder="Company name"></div></div>
