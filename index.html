@@ -1,858 +1,185 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Packfy | Packaging Simplified.</title>
-
     <meta name="description" content="Packfy provides high-speed industrial packaging machinery and customized packaging systems for multiple industries.">
     <meta name="theme-color" content="#102339">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
     <link rel="stylesheet" href="css/style.css">
+    <style>
+        #solutions .solution-grid, .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; }
+        #solutions .solution-card, .product-grid .solution-card { display: flex; flex-direction: column; }
+        #solutions .solution-content, .product-grid .solution-content { display: flex; flex-direction: column; flex: 1; }
+        #solutions .text-link, .product-grid .text-link { margin-top: auto; align-self: flex-start; }
+        .product-grid .solution-image img { object-fit: contain; }
+        @media (min-width: 901px) { .application-grid, .industry-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+        @media (max-width: 900px) { #solutions .solution-grid, .product-grid { grid-template-columns: 1fr; } }
+    </style>
     <script src="js/main.js" defer></script>
 </head>
-
 <body>
-
-    <!-- Top Contact Bar -->
-    <div class="top-bar">
-        <div class="container top-bar-content">
-            <span>
-                <i class="fa-solid fa-globe"></i>
-                Indian expertise. Global solutions.
-            </span>
-
-            <div class="top-contact">
-                <a href="tel:+911135861301">
-                    <i class="fa-solid fa-phone"></i>
-                    +91 11 35861301
-                </a>
-
-                <a href="mailto:info@packfy.in">
-                    <i class="fa-regular fa-envelope"></i>
-                    info@packfy.in
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Navigation -->
-    <header class="header" id="header">
-        <div class="container navbar">
-
-            <a href="#home" class="logo" aria-label="Packfy home">
-                pack<span>fy.</span>
-                <small>PACKAGING SIMPLIFIED</small>
-            </a>
-
-            <nav class="nav-menu" id="navMenu">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About Us</a>
-                <a href="#solutions" class="nav-link">Solutions</a>
-                <a href="#industries" class="nav-link">Industries</a>
-                <a href="#contact" class="nav-link">Contact</a>
-
-                <a href="#contact" class="btn btn-primary mobile-quote">
-                    Get a Quote
-                </a>
-            </nav>
-
-            <a href="#contact" class="btn btn-primary desktop-quote">
-                Get a Quote
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-            <button class="menu-toggle" id="menuToggle"
-                    aria-label="Toggle navigation"
-                    aria-controls="navMenu"
-                    aria-expanded="false">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-
-        </div>
-    </header>
-
+    <div class="top-bar"><div class="container top-bar-content">
+        <span><i class="fa-solid fa-globe"></i> Indian expertise. Global solutions.</span>
+        <div class="top-contact"><a href="tel:+911135861301"><i class="fa-solid fa-phone"></i> +91 11 35861301</a><a href="mailto:info@packfy.in"><i class="fa-regular fa-envelope"></i> info@packfy.in</a></div>
+    </div></div>
+    <header class="header" id="header"><div class="container navbar">
+        <a href="#home" class="logo" aria-label="Packfy home">pack<span>fy.</span><small>PACKAGING SIMPLIFIED</small></a>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About Us</a>
+            <a href="#solutions" class="nav-link">Solutions</a>
+            <a href="#products" class="nav-link">Products</a>
+            <a href="#industries" class="nav-link">Industries</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="#contact" class="btn btn-primary mobile-quote">Get a Quote</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary desktop-quote">Get a Quote <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div></header>
     <main>
-
-        <!-- Hero Section -->
         <section class="hero" id="home">
-
-            <div class="hero-grid"></div>
-            <div class="hero-glow"></div>
-
+            <div class="hero-grid"></div><div class="hero-glow"></div>
             <div class="container hero-content">
-
                 <div class="hero-text">
-
-                    <div class="eyebrow light">
-                        <span class="indicator"></span>
-                        ENGINEERED FOR PERFORMANCE
-                    </div>
-
-                    <h1>
-                        Packaging.<br>
-                        <span>Simplified.</span>
-                    </h1>
-
-                    <p>
-                        Intelligent packaging machinery and systems
-                        designed for speed, precision and the evolving
-                        demands of modern production.
-                    </p>
-
-                    <div class="hero-buttons">
-                        <a href="#solutions" class="btn btn-primary">
-                            Explore Solutions
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-
-                        <a href="#contact" class="btn btn-outline">
-                            Talk to Our Team
-                        </a>
-                    </div>
-
-                    <div class="hero-note">
-                        <span></span>
-                        Packaging solutions tailored to your business.
-                    </div>
-
+                    <div class="eyebrow light"><span class="indicator"></span> ENGINEERED FOR PERFORMANCE</div>
+                    <h1>Packaging.<br><span>Simplified.</span></h1>
+                    <p>Intelligent packaging machinery and systems designed for speed, precision and the evolving demands of modern production.</p>
+                    <div class="hero-buttons"><a href="#solutions" class="btn btn-primary">Explore Solutions <i class="fa-solid fa-arrow-right"></i></a><a href="#contact" class="btn btn-outline">Talk to Our Team</a></div>
+                    <div class="hero-note"><span></span> Packaging solutions tailored to your business.</div>
                 </div>
-
                 <div class="hero-visual">
-
-                    <div class="image-orbit orbit-one"></div>
-                    <div class="image-orbit orbit-two"></div>
-
-                    <img
-                        src="images/images4.jpeg"
-                        alt="Packfy industrial packaging machinery"
-                        class="hero-machine"
-                        data-fallback="machine"
-                    >
-
-                    <div class="floating-card card-speed">
-                        <i class="fa-solid fa-gauge-high"></i>
-                        <div>
-                            <strong>High Speed</strong>
-                            <small>Efficient production</small>
-                        </div>
-                    </div>
-
-                    <div class="floating-card card-precision">
-                        <i class="fa-solid fa-crosshairs"></i>
-                        <div>
-                            <strong>Precision</strong>
-                            <small>Consistent performance</small>
-                        </div>
-                    </div>
-
-                    <span class="visual-caption">
-                        INDUSTRIAL PACKAGING TECHNOLOGY
-                    </span>
-
-                </div>
-
-            </div>
-
-            <a href="#features" class="scroll-indicator"
-               aria-label="Scroll to features">
-                <i class="fa-solid fa-arrow-down"></i>
-            </a>
-
-        </section>
-
-        <!-- Key Features -->
-        <section class="feature-strip" id="features">
-            <div class="container feature-grid">
-
-                <div class="feature-item">
-                    <i class="fa-solid fa-gauge-high"></i>
-                    <div>
-                        <h3>High Performance</h3>
-                        <p>Designed for efficiency</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <i class="fa-solid fa-crosshairs"></i>
-                    <div>
-                        <h3>Precision</h3>
-                        <p>Consistent packaging</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <i class="fa-solid fa-gears"></i>
-                    <div>
-                        <h3>Customized Solutions</h3>
-                        <p>Built around your needs</p>
-                    </div>
-                </div>
-
-                <div class="feature-item">
-                    <i class="fa-solid fa-headset"></i>
-                    <div>
-                        <h3>Dedicated Support</h3>
-                        <p>Support beyond purchase</p>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- About -->
-        <section class="section about-section" id="about">
-            <div class="container about-grid">
-
-                <div class="about-visual reveal">
-
-                    <div class="about-image">
-                        <img
-                            src="images/banner.jpeg"
-                            alt="Packfy packaging technology"
-                            loading="lazy"
-                            data-fallback="machine"
-                        >
-                    </div>
-
-                    <div class="about-image-label">
-                        <i class="fa-solid fa-globe"></i>
-                        <div>
-                            <strong>Based in India.</strong>
-                            <span>Serving customers globally.</span>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="about-content reveal">
-
-                    <span class="eyebrow">ABOUT PACKFY</span>
-
-                    <h2>
-                        More than machinery.<br>
-                        <span class="accent">A packaging partner.</span>
-                    </h2>
-
-                    <p>
-                        At Packfy, we bring together packaging technology,
-                        engineering expertise and customer-focused service
-                        to address the needs of modern industries.
-                    </p>
-
-                    <p>
-                        From powders and granules to liquids, solids and
-                        pastes, we help businesses find packaging solutions
-                        suited to their products and production requirements.
-                    </p>
-
-                    <div class="about-points">
-
-                        <div>
-                            <i class="fa-solid fa-circle-check"></i>
-                            Application-focused machinery
-                        </div>
-
-                        <div>
-                            <i class="fa-solid fa-circle-check"></i>
-                            Customized packaging systems
-                        </div>
-
-                        <div>
-                            <i class="fa-solid fa-circle-check"></i>
-                            Quality and reliability
-                        </div>
-
-                        <div>
-                            <i class="fa-solid fa-circle-check"></i>
-                            Consultation and support
-                        </div>
-
-                    </div>
-
-                    <a href="#contact" class="text-link">
-                        Get to know us
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Products and Solutions -->
-        <section class="section solutions-section" id="solutions">
-            <div class="container">
-
-                <div class="section-heading reveal">
-                    <span class="eyebrow">OUR SOLUTIONS</span>
-
-                    <h2>Built around your production.</h2>
-
-                    <p>
-                        Explore machinery and packaging systems
-                        designed around your application.
-                    </p>
-                </div>
-
-                <div class="solution-grid">
-
-                    <article class="solution-card reveal">
-
-                        <div class="solution-image">
-                            <span class="product-number">01</span>
-
-                            <img
-                                src="images/images2.jpeg"
-                                alt="Industrial packaging machine"
-                                loading="lazy"
-                                data-fallback="machine"
-                            >
-                        </div>
-
-                        <div class="solution-content">
-
-                            <span class="product-category">
-                                PACKAGING TECHNOLOGY
-                            </span>
-
-                            <h3>Packaging Machines</h3>
-
-                            <p>
-                                High-speed machinery for efficient,
-                                reliable and precise packaging across
-                                a range of product applications.
-                            </p>
-
-                            <button class="text-link enquiry-btn"
-                                    data-product="Packaging Machines">
-                                Discuss Requirements
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-
-                        </div>
-                    </article>
-
-                    <article class="solution-card reveal">
-
-                        <div class="solution-image">
-                            <span class="product-number">02</span>
-
-                            <img
-                                src="images/images1.jpeg"
-                                alt="Industrial packaging system"
-                                loading="lazy"
-                                data-fallback="system"
-                            >
-                        </div>
-
-                        <div class="solution-content">
-
-                            <span class="product-category">
-                                INTEGRATED SOLUTIONS
-                            </span>
-
-                            <h3>Packaging Systems</h3>
-
-                            <p>
-                                Integrated packaging solutions developed
-                                around your production workflow and
-                                business requirements.
-                            </p>
-
-                            <button class="text-link enquiry-btn"
-                                    data-product="Packaging Systems">
-                                Discuss Requirements
-                                <i class="fa-solid fa-arrow-right"></i>
-                            </button>
-
-                        </div>
-                    </article>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Product Applications -->
-        <section class="section applications-section" id="applications">
-            <div class="container">
-
-                <div class="section-heading reveal">
-                    <span class="eyebrow">VERSATILE APPLICATIONS</span>
-
-                    <h2>Different products. One packaging partner.</h2>
-
-                    <p>
-                        Find a solution suited to the characteristics
-                        of your product.
-                    </p>
-                </div>
-
-                <div class="application-grid">
-
-                    <button class="application-card enquiry-btn reveal"
-                            data-product="Powder Packaging">
-                        <i class="fa-solid fa-mound"></i>
-                        <h3>Powders</h3>
-                        <p>Fine and powdered products</p>
-                        <span>Explore <i class="fa-solid fa-arrow-right"></i></span>
-                    </button>
-
-                    <button class="application-card enquiry-btn reveal"
-                            data-product="Granule Packaging">
-                        <i class="fa-solid fa-braille"></i>
-                        <h3>Granules</h3>
-                        <p>Grains and granular materials</p>
-                        <span>Explore <i class="fa-solid fa-arrow-right"></i></span>
-                    </button>
-
-                    <button class="application-card enquiry-btn reveal"
-                            data-product="Solid Packaging">
-                        <i class="fa-solid fa-cubes"></i>
-                        <h3>Solids</h3>
-                        <p>Solid products and components</p>
-                        <span>Explore <i class="fa-solid fa-arrow-right"></i></span>
-                    </button>
-
-                    <button class="application-card enquiry-btn reveal"
-                            data-product="Liquid Packaging">
-                        <i class="fa-solid fa-droplet"></i>
-                        <h3>Liquids</h3>
-                        <p>Liquid filling applications</p>
-                        <span>Explore <i class="fa-solid fa-arrow-right"></i></span>
-                    </button>
-
-                    <button class="application-card enquiry-btn reveal"
-                            data-product="Paste Packaging">
-                        <i class="fa-solid fa-fill-drip"></i>
-                        <h3>Paste</h3>
-                        <p>Viscous product applications</p>
-                        <span>Explore <i class="fa-solid fa-arrow-right"></i></span>
-                    </button>
-
+                    <div class="image-orbit orbit-one"></div><div class="image-orbit orbit-two"></div>
+                    <img src="images/images4.jpeg" alt="Packfy industrial packaging machinery" class="hero-machine" data-fallback="machine">
+                    <div class="floating-card card-speed"><i class="fa-solid fa-gauge-high"></i><div><strong>High Speed</strong><small>Efficient production</small></div></div>
+                    <div class="floating-card card-precision"><i class="fa-solid fa-crosshairs"></i><div><strong>Precision</strong><small>Consistent performance</small></div></div>
+                    <span class="visual-caption">INDUSTRIAL PACKAGING TECHNOLOGY</span>
                 </div>
             </div>
+            <a href="#features" class="scroll-indicator" aria-label="Scroll to features"><i class="fa-solid fa-arrow-down"></i></a>
         </section>
-
-        <!-- Industries -->
-        <section class="section industries-section" id="industries">
-
-            <div class="container">
-
-                <div class="section-heading reveal">
-                    <span class="eyebrow light">INDUSTRIES WE SERVE</span>
-
-                    <h2>
-                        Engineered for<br>
-                        <span class="accent">diverse industries.</span>
-                    </h2>
-
-                    <p>
-                        Packaging requirements are different for every
-                        industry. Our approach starts with understanding yours.
-                    </p>
-                </div>
-
-                <div class="industry-grid">
-
-                    <article class="industry-card reveal">
-                        <span class="industry-number">01</span>
-                        <i class="fa-solid fa-wheat-awn"></i>
-                        <h3>Food &amp; Beverages</h3>
-                        <p>Packaging solutions for food products.</p>
-                    </article>
-
-                    <article class="industry-card reveal">
-                        <span class="industry-number">02</span>
-                        <i class="fa-solid fa-capsules"></i>
-                        <h3>Pharmaceuticals</h3>
-                        <p>Packaging for pharmaceutical applications.</p>
-                    </article>
-
-                    <article class="industry-card reveal">
-                        <span class="industry-number">03</span>
-                        <i class="fa-solid fa-pump-soap"></i>
-                        <h3>Cosmetics</h3>
-                        <p>Packaging for beauty and personal care products.</p>
-                    </article>
-
-                    <article class="industry-card reveal">
-                        <span class="industry-number">04</span>
-                        <i class="fa-solid fa-basket-shopping"></i>
-                        <h3>FMCG</h3>
-                        <p>Solutions for everyday consumer products.</p>
-                    </article>
-
-                    <article class="industry-card reveal">
-                        <span class="industry-number">05</span>
-                        <i class="fa-solid fa-seedling"></i>
-                        <h3>Agrochemicals</h3>
-                        <p>Packaging for agricultural chemical products.</p>
-                    </article>
-
-                    <article class="industry-card reveal">
-                        <span class="industry-number">06</span>
-                        <i class="fa-solid fa-bag-shopping"></i>
-                        <h3>Bags &amp; Other Products</h3>
-                        <p>Solutions for varied packaging requirements.</p>
-                    </article>
-
-                </div>
-
+        <section class="feature-strip" id="features"><div class="container feature-grid">
+            <div class="feature-item"><i class="fa-solid fa-gauge-high"></i><div><h3>High Performance</h3><p>Designed for efficiency</p></div></div>
+            <div class="feature-item"><i class="fa-solid fa-crosshairs"></i><div><h3>Precision</h3><p>Consistent packaging</p></div></div>
+            <div class="feature-item"><i class="fa-solid fa-gears"></i><div><h3>Customized Solutions</h3><p>Built around your needs</p></div></div>
+            <div class="feature-item"><i class="fa-solid fa-headset"></i><div><h3>Dedicated Support</h3><p>Support beyond purchase</p></div></div>
+        </div></section>
+        <section class="section about-section" id="about"><div class="container about-grid">
+            <div class="about-visual reveal"><div class="about-image"><img src="images/banner.jpeg" alt="Packfy packaging technology" loading="lazy" data-fallback="machine"></div><div class="about-image-label"><i class="fa-solid fa-globe"></i><div><strong>Based in India.</strong><span>Serving customers globally.</span></div></div></div>
+            <div class="about-content reveal"><span class="eyebrow">ABOUT PACKFY</span><h2>More than machinery.<br><span class="accent">A packaging partner.</span></h2>
+                <p>At Packfy, we bring together packaging technology, engineering expertise and customer-focused service to address the needs of modern industries.</p>
+                <p>From powders and granules to liquids, solids and pastes, we help businesses find packaging solutions suited to their products and production requirements.</p>
+                <div class="about-points"><div><i class="fa-solid fa-circle-check"></i> Application-focused machinery</div><div><i class="fa-solid fa-circle-check"></i> Customized packaging systems</div><div><i class="fa-solid fa-circle-check"></i> Quality and reliability</div><div><i class="fa-solid fa-circle-check"></i> Consultation and support</div></div>
+                <a href="#contact" class="text-link">Get to know us <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-        </section>
-
-        <!-- Why Packfy -->
-        <section class="section why-section" id="why-packfy">
-
-            <div class="container why-grid">
-
-                <div class="why-heading reveal">
-
-                    <span class="eyebrow">THE PACKFY APPROACH</span>
-
-                    <h2>
-                        Your production.<br>
-                        <span class="accent">Our priority.</span>
-                    </h2>
-
-                    <p>
-                        We focus on understanding your requirements
-                        and helping you select a packaging solution
-                        that works for your business.
-                    </p>
-
-                    <a href="#contact" class="btn btn-primary">
-                        Let's Work Together
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                </div>
-
-                <div class="why-items">
-
-                    <div class="why-item reveal">
-                        <div class="why-icon">
-                            <i class="fa-solid fa-lightbulb"></i>
-                        </div>
-                        <div>
-                            <h3>Innovation &amp; Technology</h3>
-                            <p>
-                                Packaging solutions developed around
-                                changing production demands.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="why-item reveal">
-                        <div class="why-icon">
-                            <i class="fa-solid fa-sliders"></i>
-                        </div>
-                        <div>
-                            <h3>Customized Approach</h3>
-                            <p>
-                                Solutions selected around your products,
-                                applications and business requirements.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="why-item reveal">
-                        <div class="why-icon">
-                            <i class="fa-solid fa-shield-halved"></i>
-                        </div>
-                        <div>
-                            <h3>Quality &amp; Reliability</h3>
-                            <p>
-                                A focus on dependable machinery
-                                and consistent performance.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="why-item reveal">
-                        <div class="why-icon">
-                            <i class="fa-solid fa-handshake"></i>
-                        </div>
-                        <div>
-                            <h3>Customer Partnership</h3>
-                            <p>
-                                Dedicated assistance from consultation
-                                through ongoing support.
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-
+        </div></section>
+        <!-- Solutions -->
+        <section class="section solutions-section" id="solutions"><div class="container">
+            <div class="section-heading reveal"><span class="eyebrow">OUR SOLUTIONS</span><h2>Built around your production.</h2><p>Explore machinery and packaging systems designed around your application.</p></div>
+            <div class="solution-grid">
+                <article class="solution-card reveal">
+                    <div class="solution-image"><span class="product-number">01</span><img src="images/Solution1.png" alt="Liquid Packaging Machine" loading="lazy"></div>
+                    <div class="solution-content"><span class="product-category">PACKAGING TECHNOLOGY</span><h3>Liquid Packaging Machine</h3><p>Advanced liquid packaging machines designed for precise filling, reliable sealing and efficient production. Suitable for a wide range of liquid products, with configurations tailored to different packaging and production requirements.</p><button class="text-link enquiry-btn" data-product="Liquid Packaging Machine">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
+                </article>
+                <article class="solution-card reveal">
+                    <div class="solution-image"><span class="product-number">02</span><img src="images/Solution4.png" alt="Single Head Liquid Packing Machine" loading="lazy"></div>
+                    <div class="solution-content"><span class="product-category">LIQUID PACKAGING</span><h3>Single Head Liquid Packing Machine</h3><p>Compact single-head liquid packing machine designed for accurate filling and reliable sealing of liquid products. Ideal for small and medium-scale production, with a focus on ease of operation, consistent packaging and efficient use of space.</p><button class="text-link enquiry-btn" data-product="Single Head Liquid Packing Machine">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
+                </article>
+                <article class="solution-card reveal">
+                    <div class="solution-image"><span class="product-number">03</span><img src="images/Solution2.png" alt="Vertical Form Seal Machine" loading="lazy"></div>
+                    <div class="solution-content"><span class="product-category">INTEGRATED SOLUTIONS</span><h3>Vertical Form Seal Machine</h3><p>Versatile vertical form, fill and seal (VFFS) machines designed for efficient and consistent packaging of powders, granules and solid products. Engineered for precision, operational reliability and varying production requirements.</p><button class="text-link enquiry-btn" data-product="Vertical Form Seal Machine">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
+                </article>
+                
             </div>
-        </section>
-
-        <!-- Call to Action -->
-        <section class="cta-section">
-            <div class="container cta-content">
-
-                <div>
-                    <span>LET'S BUILD SOMETHING BETTER</span>
-
-                    <h2>Ready to simplify your packaging?</h2>
-
-                    <p>Tell us what you need. We'll explore the possibilities.</p>
-                </div>
-
-                <a href="#contact" class="btn btn-white">
-                    Get in Touch
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-
+        </div></section>
+        <!-- Products -->
+        <section class="section solutions-section" id="products"><div class="container">
+            <div class="section-heading reveal"><span class="eyebrow">OUR PRODUCTS</span><h2>Quality packaging. Reliable protection.</h2><p>Explore our range of packaging materials designed to protect products, preserve freshness and meet diverse industry requirements.</p></div>
+            <div class="solution-grid product-grid">
+                <article class="solution-card reveal">
+                    <div class="solution-image"><span class="product-number">01</span><img src="images/Product1.png" alt="Aluminium Lid Foil" loading="lazy"></div>
+                    <div class="solution-content"><span class="product-category">PACKAGING MATERIALS</span><h3>Aluminium Lid Foil</h3><p>We manufacture high-quality aluminium foil lids for the food, dairy and beverage industries. These lightweight, protective lids provide reliable sealing for disposable food containers, helping maintain product freshness and hygiene. Available in various sizes, shapes and customized designs, including brand logos, product information and printed graphics.</p><button class="text-link enquiry-btn" data-product="Aluminium Lid Foil">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
+                </article>
+                <article class="solution-card reveal">
+                    <div class="solution-image"><span class="product-number">02</span><img src="images/Product2-1.jpeg" alt="Induction Wads" loading="lazy"></div>
+                    <div class="solution-content"><span class="product-category">SEALING SOLUTIONS</span><h3>Induction Wads</h3><p>Our induction sealing wads are designed to provide secure, tamper-evident and leak-resistant seals for bottles, jars and containers. They help protect products from moisture, contamination and leakage while preserving freshness. Available in various sizes and material configurations to suit food, beverage, pharmaceutical, cosmetic and personal care packaging applications.</p><button class="text-link enquiry-btn" data-product="Induction Wads">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
+                </article>
+                <article class="solution-card reveal">
+                    <div class="solution-image"><span class="product-number">03</span><img src="images/Product3-2.jpg" alt="Butter Foil Paper" loading="lazy"></div>
+                    <div class="solution-content"><span class="product-category">FLEXIBLE PACKAGING</span><h3>Butter Foil Paper</h3><p>Butter foil paper is a high-performance, flexible packaging material that combines paper, aluminium foil and suitable polymer layers to provide excellent barrier protection against moisture, light and gases. Its protective properties and optional heat-sealable configurations make it ideal for preserving the freshness and quality of butter, dairy products, confectionery, tea and other sensitive products.</p><button class="text-link enquiry-btn" data-product="Butter Foil Paper">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
+                </article>
             </div>
-        </section>
-
-        <!-- Contact -->
-        <section class="section contact-section" id="contact">
-
-            <div class="container contact-grid">
-
-                <div class="contact-information reveal">
-
-                    <span class="eyebrow">GET IN TOUCH</span>
-
-                    <h2>
-                        Let's talk<br>
-                        <span class="accent">packaging.</span>
-                    </h2>
-
-                    <p>
-                        Whether you are exploring a new packaging machine
-                        or looking to improve your production process,
-                        we'd like to hear from you.
-                    </p>
-
-                    <div class="contact-detail">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <div>
-                            <h3>Head Office</h3>
-                            <p>
-                                735, 2nd Floor, Double Storey<br>
-                                New Rajinder Nagar<br>
-                                New Delhi - 110060, India
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="contact-detail">
-                        <i class="fa-solid fa-phone"></i>
-                        <div>
-                            <h3>Call Us</h3>
-                            <a href="tel:+911135861301">
-                                +91 11 35861301
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="contact-detail">
-                        <i class="fa-regular fa-envelope"></i>
-                        <div>
-                            <h3>Email Us</h3>
-                            <a href="mailto:info@packfy.in">
-                                info@packfy.in
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="contact-form-wrapper reveal">
-
-                    <h3>Request a Quote</h3>
-                    <p>Tell us about your packaging requirements.</p>
-
-                    <!-- Netlify Forms -->
-                    <form id="enquiryForm"
-                          name="packfy-enquiry"
-                          method="POST"
-                          data-netlify="true"
-                          netlify-honeypot="bot-field">
-
-                        <input type="hidden"
-                               name="form-name"
-                               value="packfy-enquiry">
-
-                        <div hidden>
-                            <label>
-                                Do not fill this field
-                                <input name="bot-field">
-                            </label>
-                        </div>
-
-                        <div class="form-row">
-
-                            <div class="form-group">
-                                <label for="name">Full Name *</label>
-                                <input id="name" name="name"
-                                       type="text"
-                                       autocomplete="name"
-                                       placeholder="Your name" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="company">Company</label>
-                                <input id="company" name="company"
-                                       type="text"
-                                       autocomplete="organization"
-                                       placeholder="Company name">
-                            </div>
-
-                        </div>
-
-                        <div class="form-row">
-
-                            <div class="form-group">
-                                <label for="email">Email *</label>
-                                <input id="email" name="email"
-                                       type="email"
-                                       autocomplete="email"
-                                       placeholder="Email address" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="phone">Phone</label>
-                                <input id="phone" name="phone"
-                                       type="tel"
-                                       autocomplete="tel"
-                                       placeholder="Contact number">
-                            </div>
-
-                        </div>
-
-                        <div class="form-group">
-                            <label for="product">Interested In *</label>
-
-                            <select id="product" name="product" required>
-                                <option value="">Select a solution</option>
-                                <option>Packaging Machines</option>
-                                <option>Packaging Systems</option>
-                                <option>Powder Packaging</option>
-                                <option>Granule Packaging</option>
-                                <option>Solid Packaging</option>
-                                <option>Liquid Packaging</option>
-                                <option>Paste Packaging</option>
-                                <option>Other Requirements</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="message">Your Requirements *</label>
-
-                            <textarea id="message" name="message"
-                                      rows="5"
-                                      placeholder="Tell us about your product and packaging needs..."
-                                      required></textarea>
-                        </div>
-
-                        <button type="submit"
-                                class="btn btn-primary submit-btn"
-                                id="submitButton">
-                            Send Enquiry
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </button>
-
-                        <p id="formStatus"
-                           class="form-status"
-                           role="status"
-                           aria-live="polite"></p>
-
-                    </form>
-
-                </div>
-
+        </div></section>
+        <section class="section applications-section" id="applications"><div class="container">
+            <div class="section-heading reveal"><span class="eyebrow">VERSATILE APPLICATIONS</span><h2>Different products. One packaging partner.</h2><p>Find a solution suited to the characteristics of your product.</p></div>
+            <div class="application-grid">
+                <button class="application-card enquiry-btn reveal" data-product="Powder Packaging"><i class="fa-solid fa-mound"></i><h3>Powders</h3><p>Fine and powdered products</p><span>Explore <i class="fa-solid fa-arrow-right"></i></span></button>
+                <button class="application-card enquiry-btn reveal" data-product="Granule Packaging"><i class="fa-solid fa-braille"></i><h3>Granules</h3><p>Grains and granular materials</p><span>Explore <i class="fa-solid fa-arrow-right"></i></span></button>
+                <button class="application-card enquiry-btn reveal" data-product="Solid Packaging"><i class="fa-solid fa-cubes"></i><h3>Solids</h3><p>Solid products and components</p><span>Explore <i class="fa-solid fa-arrow-right"></i></span></button>
+                <button class="application-card enquiry-btn reveal" data-product="Liquid Packaging"><i class="fa-solid fa-droplet"></i><h3>Liquids</h3><p>Liquid filling applications</p><span>Explore <i class="fa-solid fa-arrow-right"></i></span></button>
             </div>
-
-        </section>
-
+        </div></section>
+        <section class="section industries-section" id="industries"><div class="container">
+            <div class="section-heading reveal"><span class="eyebrow light">INDUSTRIES WE SERVE</span><h2>Engineered for<br><span class="accent">diverse industries.</span></h2><p>Packaging requirements are different for every industry. Our approach starts with understanding yours.</p></div>
+            <div class="industry-grid">
+                <article class="industry-card reveal"><span class="industry-number">01</span><i class="fa-solid fa-wheat-awn"></i><h3>Food &amp; Beverages</h3><p>Packaging solutions for food products.</p></article>
+                <article class="industry-card reveal"><span class="industry-number">02</span><i class="fa-solid fa-capsules"></i><h3>Pharmaceuticals</h3><p>Packaging for pharmaceutical applications.</p></article>
+                <article class="industry-card reveal"><span class="industry-number">03</span><i class="fa-solid fa-pump-soap"></i><h3>Cosmetics</h3><p>Packaging for beauty and personal care products.</p></article>
+                <article class="industry-card reveal"><span class="industry-number">04</span><i class="fa-solid fa-basket-shopping"></i><h3>FMCG</h3><p>Solutions for everyday consumer products.</p></article>
+            </div>
+        </div></section>
+        <section class="section why-section" id="why-packfy"><div class="container why-grid">
+            <div class="why-heading reveal"><span class="eyebrow">THE PACKFY APPROACH</span><h2>Your production.<br><span class="accent">Our priority.</span></h2><p>We focus on understanding your requirements and helping you select a packaging solution that works for your business.</p><a href="#contact" class="btn btn-primary">Let's Work Together <i class="fa-solid fa-arrow-right"></i></a></div>
+            <div class="why-items">
+                <div class="why-item reveal"><div class="why-icon"><i class="fa-solid fa-lightbulb"></i></div><div><h3>Innovation &amp; Technology</h3><p>Packaging solutions developed around changing production demands.</p></div></div>
+                <div class="why-item reveal"><div class="why-icon"><i class="fa-solid fa-sliders"></i></div><div><h3>Customized Approach</h3><p>Solutions selected around your products, applications and business requirements.</p></div></div>
+                <div class="why-item reveal"><div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div><div><h3>Quality &amp; Reliability</h3><p>A focus on dependable machinery and consistent performance.</p></div></div>
+                <div class="why-item reveal"><div class="why-icon"><i class="fa-solid fa-handshake"></i></div><div><h3>Customer Partnership</h3><p>Dedicated assistance from consultation through ongoing support.</p></div></div>
+            </div>
+        </div></section>
+        <section class="cta-section"><div class="container cta-content"><div><span>LET'S BUILD SOMETHING BETTER</span><h2>Ready to simplify your packaging?</h2><p>Tell us what you need. We'll explore the possibilities.</p></div><a href="#contact" class="btn btn-white">Get in Touch <i class="fa-solid fa-arrow-right"></i></a></div></section>
+        <section class="section contact-section" id="contact"><div class="container contact-grid">
+            <div class="contact-information reveal"><span class="eyebrow">GET IN TOUCH</span><h2>Let's talk<br><span class="accent">packaging.</span></h2><p>Whether you are exploring a new packaging machine or looking to improve your production process, we'd like to hear from you.</p>
+                <div class="contact-detail"><i class="fa-solid fa-location-dot"></i><div><h3>Head Office</h3><p>735, 2nd Floor, Double Storey<br>New Rajinder Nagar<br>New Delhi - 110060, India</p></div></div>
+                <div class="contact-detail"><i class="fa-solid fa-phone"></i><div><h3>Call Us</h3><a href="tel:+911135861301">+91 11 35861301</a></div></div>
+                <div class="contact-detail"><i class="fa-regular fa-envelope"></i><div><h3>Email Us</h3><a href="mailto:info@packfy.in">info@packfy.in</a></div></div>
+            </div>
+            <div class="contact-form-wrapper reveal"><h3>Request a Quote</h3><p>Tell us about your packaging requirements.</p>
+                <form id="enquiryForm" name="packfy-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="packfy-enquiry">
+                    <div hidden><label>Do not fill this field <input name="bot-field"></label></div>
+                    <div class="form-row"><div class="form-group"><label for="name">Full Name *</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div><div class="form-group"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization" placeholder="Company name"></div></div>
+                    <div class="form-row"><div class="form-group"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="Email address" required></div><div class="form-group"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Contact number"></div></div>
+                    <div class="form-group"><label for="product">Interested In *</label><select id="product" name="product" required><option value="">Select a solution or product</option>
+                        <option>Liquid Packaging Machine</option>
+                        <option>Vertical Form Seal Machine</option>
+                        <option>Single Head Liquid Packing Machine</option>
+                        <option>Aluminium Lid Foil</option>
+                        <option>Induction Wads</option>
+                        <option>Butter Foil Paper</option>
+                        <option>Powder Packaging</option>
+                        <option>Granule Packaging</option>
+                        <option>Solid Packaging</option>
+                        <option>Liquid Packaging</option>
+                        <option>Other Requirements</option>
+                    </select></div>
+                    <div class="form-group"><label for="message">Your Requirements *</label><textarea id="message" name="message" rows="5" placeholder="Tell us about your product and packaging needs..." required></textarea></div>
+                    <button type="submit" class="btn btn-primary submit-btn" id="submitButton">Send Enquiry <i class="fa-solid fa-arrow-right"></i></button>
+                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div></section>
     </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <div class="container footer-grid">
-
-            <div class="footer-brand">
-
-                <a href="#home" class="logo">
-                    pack<span>fy.</span>
-                    <small>PACKAGING SIMPLIFIED</small>
-                </a>
-
-                <p>
-                    High-speed packaging machinery and systems
-                    for the evolving needs of modern industries.
-                </p>
-
-            </div>
-
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-
-                <a href="#home">Home</a>
-                <a href="#about">About Us</a>
-                <a href="#solutions">Our Solutions</a>
-                <a href="#industries">Industries</a>
-                <a href="#contact">Contact Us</a>
-            </div>
-
-            <div class="footer-links">
-                <h3>Our Solutions</h3>
-
-                <a href="#solutions">Packaging Machines</a>
-                <a href="#solutions">Packaging Systems</a>
-                <a href="#applications">Product Applications</a>
-            </div>
-
-            <div class="footer-links">
-                <h3>Contact</h3>
-
-                <p>New Rajinder Nagar,<br>New Delhi, India</p>
-
-                <a href="tel:+911135861301">
-                    +91 11 35861301
-                </a>
-
-                <a href="mailto:info@packfy.in">
-                    info@packfy.in
-                </a>
-            </div>
-
-        </div>
-
-        <div class="container footer-bottom">
-
-            <p>
-                &copy; <span id="currentYear"></span>
-                Packfy. All rights reserved.
-            </p>
-
-            <p>Packaging. Simplified.</p>
-
-        </div>
-
-    </footer>
-
-    <!-- Back to Top -->
-    <button id="backToTop" class="back-to-top"
-            aria-label="Back to top">
-        <i class="fa-solid fa-arrow-up"></i>
-    </button>
-
+    <footer class="footer"><div class="container footer-grid">
+        <div class="footer-brand"><a href="#home" class="logo">pack<span>fy.</span><small>PACKAGING SIMPLIFIED</small></a><p>High-speed packaging machinery and systems for the evolving needs of modern industries.</p></div>
+        <div class="footer-links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#solutions">Our Solutions</a><a href="#products">Our Products</a><a href="#industries">Industries</a><a href="#contact">Contact Us</a></div>
+        <div class="footer-links"><h3>Our Solutions</h3><a href="#solutions">Liquid Packaging Machine</a><a href="#solutions">Vertical Form Seal Machine</a><a href="#solutions">Single Head Liquid Packing Machine</a><a href="#applications">Product Applications</a><h3>Our Products</h3><a href="#products">Aluminium Lid Foil</a><a href="#products">Induction Wads</a><a href="#products">Butter Foil Paper</a></div>
+        <div class="footer-links"><h3>Contact</h3><p>New Rajinder Nagar,<br>New Delhi, India</p><a href="tel:+911135861301">+91 11 35861301</a><a href="mailto:info@packfy.in">info@packfy.in</a></div>
+    </div><div class="container footer-bottom"><p>&copy; <span id="currentYear"></span> Packfy. All rights reserved.</p><p>Packaging. Simplified.</p></div></footer>
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 </body>
 </html>
