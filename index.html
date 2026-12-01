@@ -12,7 +12,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
     <style>
-        #solutions .solution-grid, .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; }
+        #solutions .solution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; }
+        .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; }
         #solutions .solution-card, .product-grid .solution-card { display: flex; flex-direction: column; }
         #solutions .solution-content, .product-grid .solution-content { display: flex; flex-direction: column; flex: 1; }
         #solutions .text-link, .product-grid .text-link { margin-top: auto; align-self: flex-start; }
@@ -86,14 +87,9 @@
                     <div class="solution-content"><span class="product-category">PACKAGING TECHNOLOGY</span><h3>Liquid Packaging Machine</h3><p>Advanced liquid packaging machines designed for precise filling, reliable sealing and efficient production. Suitable for a wide range of liquid products, with configurations tailored to different packaging and production requirements.</p><button class="text-link enquiry-btn" data-product="Liquid Packaging Machine">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
                 </article>
                 <article class="solution-card reveal">
-                    <div class="solution-image"><span class="product-number">02</span><img src="images/Solution4.png" alt="Single Head Liquid Packing Machine" loading="lazy"></div>
-                    <div class="solution-content"><span class="product-category">LIQUID PACKAGING</span><h3>Single Head Liquid Packing Machine</h3><p>Compact single-head liquid packing machine designed for accurate filling and reliable sealing of liquid products. Ideal for small and medium-scale production, with a focus on ease of operation, consistent packaging and efficient use of space.</p><button class="text-link enquiry-btn" data-product="Single Head Liquid Packing Machine">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
-                </article>
-                <article class="solution-card reveal">
-                    <div class="solution-image"><span class="product-number">03</span><img src="images/Solution2.png" alt="Vertical Form Seal Machine" loading="lazy"></div>
+                    <div class="solution-image"><span class="product-number">02</span><img src="images/Solution2.png" alt="Vertical Form Seal Machine" loading="lazy"></div>
                     <div class="solution-content"><span class="product-category">INTEGRATED SOLUTIONS</span><h3>Vertical Form Seal Machine</h3><p>Versatile vertical form, fill and seal (VFFS) machines designed for efficient and consistent packaging of powders, granules and solid products. Engineered for precision, operational reliability and varying production requirements.</p><button class="text-link enquiry-btn" data-product="Vertical Form Seal Machine">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
                 </article>
-                
             </div>
         </div></section>
         <!-- Products -->
@@ -102,7 +98,7 @@
             <div class="solution-grid product-grid">
                 <article class="solution-card reveal">
                     <div class="solution-image"><span class="product-number">01</span><img src="images/Product1.png" alt="Aluminium Lid Foil" loading="lazy"></div>
-                    <div class="solution-content"><span class="product-category">PACKAGING MATERIALS</span><h3>Aluminium Lid Foil</h3><p>We manufacture high-quality aluminium foil lids for the food, dairy and beverage industries. These lightweight, protective lids provide reliable sealing for disposable food containers, helping maintain product freshness and hygiene. Available in various sizes, shapes and customized designs, including brand logos, product information and printed graphics.</p><button class="text-link enquiry-btn" data-product="Aluminium Lid Foil">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
+                    <div class="solution-content"><span class="product-category">PACKAGING MATERIALS</span><h3>Aluminium Lid Foil</h3><p>These lightweight, protective, high-quality aluminium foil lids provide reliable sealing for disposable food containers, helping maintain product freshness and hygiene. Available in various sizes, shapes and customized designs, including brand logos, product information and printed graphics.</p><button class="text-link enquiry-btn" data-product="Aluminium Lid Foil">Discuss Requirements <i class="fa-solid fa-arrow-right"></i></button></div>
                 </article>
                 <article class="solution-card reveal">
                     <div class="solution-image"><span class="product-number">02</span><img src="images/Product2-1.jpeg" alt="Induction Wads" loading="lazy"></div>
@@ -144,7 +140,7 @@
         <section class="cta-section"><div class="container cta-content"><div><span>LET'S BUILD SOMETHING BETTER</span><h2>Ready to simplify your packaging?</h2><p>Tell us what you need. We'll explore the possibilities.</p></div><a href="#contact" class="btn btn-white">Get in Touch <i class="fa-solid fa-arrow-right"></i></a></div></section>
         <section class="section contact-section" id="contact"><div class="container contact-grid">
             <div class="contact-information reveal"><span class="eyebrow">GET IN TOUCH</span><h2>Let's talk<br><span class="accent">packaging.</span></h2><p>Whether you are exploring a new packaging machine or looking to improve your production process, we'd like to hear from you.</p>
-                <div class="contact-detail"><i class="fa-solid fa-location-dot"></i><div><h3>Head Office</h3><p>735, 2nd Floor, Double Storey<br>New Rajinder Nagar<br>New Delhi - 110060, India</p></div></div>
+                <div class="contact-detail"><i class="fa-solid fa-location-dot"></i><div><h3>Head Office</h3><p>735, Double Storey<br>New Rajinder Nagar<br>New Delhi - 110060, India</p></div></div>
                 <div class="contact-detail"><i class="fa-solid fa-phone"></i><div><h3>Call Us</h3><a href="tel:+911135861301">+91 11 35861301</a></div></div>
                 <div class="contact-detail"><i class="fa-regular fa-envelope"></i><div><h3>Email Us</h3><a href="mailto:info@packfy.in">info@packfy.in</a></div></div>
             </div>
@@ -157,7 +153,6 @@
                     <div class="form-group"><label for="product">Interested In *</label><select id="product" name="product" required><option value="">Select a solution or product</option>
                         <option>Liquid Packaging Machine</option>
                         <option>Vertical Form Seal Machine</option>
-                        <option>Single Head Liquid Packing Machine</option>
                         <option>Aluminium Lid Foil</option>
                         <option>Induction Wads</option>
                         <option>Butter Foil Paper</option>
@@ -177,7 +172,7 @@
     <footer class="footer"><div class="container footer-grid">
         <div class="footer-brand"><a href="#home" class="logo">pack<span>fy.</span><small>PACKAGING SIMPLIFIED</small></a><p>High-speed packaging machinery and systems for the evolving needs of modern industries.</p></div>
         <div class="footer-links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#solutions">Our Solutions</a><a href="#products">Our Products</a><a href="#industries">Industries</a><a href="#contact">Contact Us</a></div>
-        <div class="footer-links"><h3>Our Solutions</h3><a href="#solutions">Liquid Packaging Machine</a><a href="#solutions">Vertical Form Seal Machine</a><a href="#solutions">Single Head Liquid Packing Machine</a><a href="#applications">Product Applications</a><h3>Our Products</h3><a href="#products">Aluminium Lid Foil</a><a href="#products">Induction Wads</a><a href="#products">Butter Foil Paper</a></div>
+        <div class="footer-links"><h3>Our Solutions</h3><a href="#solutions">Liquid Packaging Machine</a><a href="#solutions">Vertical Form Seal Machine</a><a href="#applications">Product Applications</a><h3>Our Products</h3><a href="#products">Aluminium Lid Foil</a><a href="#products">Induction Wads</a><a href="#products">Butter Foil Paper</a></div>
         <div class="footer-links"><h3>Contact</h3><p>New Rajinder Nagar,<br>New Delhi, India</p><a href="tel:+911135861301">+91 11 35861301</a><a href="mailto:info@packfy.in">info@packfy.in</a></div>
     </div><div class="container footer-bottom"><p>&copy; <span id="currentYear"></span> Packfy. All rights reserved.</p><p>Packaging. Simplified.</p></div></footer>
     <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
